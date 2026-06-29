@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3eu034/v1
+canonical_location: https://kanripo.org/bkk/KR3eu034/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 醫宗金鑑·痘疹心法要訣
+  identifiers:
+    krp: KR3eu034
+  tags:
+    kr-categories: KR3eu
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eu034.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3eu034_001.yaml
+    hash: sha256:806a004581a7ea7e8f98c3c8f823a8c1112927dd64afb67c308562b8c2b1f0f9
+table_of_contents: []
+hash: sha256:755cea32c93c864fb1e0f7149e63b0da315d2f3b04ec87d0fc53382efe169478
