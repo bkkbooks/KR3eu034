@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eu034/v1
 canonical_location: https://kanripo.org/bkk/KR3eu034/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 醫宗金鑑·痘疹心法要訣
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3eu034_001.yaml
     hash: sha256:806a004581a7ea7e8f98c3c8f823a8c1112927dd64afb67c308562b8c2b1f0f9
 table_of_contents: []
-hash: sha256:755cea32c93c864fb1e0f7149e63b0da315d2f3b04ec87d0fc53382efe169478
+hash: sha256:c072202817cd572131f9637dfe28bdc92aff39fba61ff927e1f5496622cfeafa
